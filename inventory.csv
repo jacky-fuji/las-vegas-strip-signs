@@ -41,10 +41,10 @@ Caesars corner | P A L A C E.001,Caesars Palace,FONT,1,1,0,0
 "Caesars corner | limestone pier, LED cabinet and pediment",Caesars Palace,MESH,1,1,0,7140
 Carnaval Court | raised lettering,Harrah's,FONT,1,1,0,0
 Carnaval Court | script,Harrah's,FONT,1,1,0,0
-Circus | Gilded entrance cartouche,Circus Circus,MESH,1,0,0,1537
+Circus | Gilded entrance cartouche,Circus Circus,MESH,1,0,0,3134
 Circus | attraction programme -1,Circus Circus,FONT,1,0,0,0
 Circus | attraction programme 1,Circus Circus,FONT,1,0,0,0
-Circus | entrance name,Circus Circus,FONT,1,0,0,0
+Circus | entrance name,Circus Circus,MESH,1,0,0,6684
 Circus | pylon face -1 0,Circus Circus,MESH,1,0,0,5696
 Circus | pylon face -1 1,Circus Circus,MESH,1,0,0,4838
 Circus | pylon face 1 0,Circus Circus,MESH,1,0,0,5696
@@ -60,8 +60,7 @@ Crystals | TOM FORD,The Shops at Crystals,FONT,1,1,0,0
 Crystals | entrance sign cabinet,The Shops at Crystals,MESH,1,1,0,5
 Crystals | street entry letters,The Shops at Crystals,FONT,1,1,0,0
 Excalibur | gate legend,Excalibur,FONT,1,1,0,0
-Facade name | ARIA,ARIA,FONT,1,0,1,0
-Facade name | Chelsea,The Cosmopolitan,FONT,1,0,1,0
+Facade name | Chelsea,The Cosmopolitan,FONT,1,0,0,0
 Fashion Show | curved promotional pylons,Fashion Show,MESH,1,1,0,192
 Fashion Show | curved promotional pylons.001,Fashion Show,MESH,1,1,0,192
 Fashion Show | mall marquees,Fashion Show,MESH,1,1,0,5
@@ -153,7 +152,7 @@ Horseshoe | west blade 9,Horseshoe,MESH,1,1,0,308
 LINQ P06 | blue tower letters,The LINQ,FONT,1,1,0,0
 LINQ P06 | concealed letter mounting channels,The LINQ,MESH,1,1,0,30
 LINQ P06 | corner THE,The LINQ,FONT,1,1,0,0
-LINQ | boulevard inscription,The LINQ,FONT,1,1,0,0
+LINQ | boulevard inscription,The LINQ,MESH,1,1,0,392
 LINQ | boulevard small THE,The LINQ,FONT,1,1,0,0
 LVCC West Hall | digital desert landscape,Las Vegas Convention Center,MESH,1,0,0,14
 LVCC West Hall | entry digital display,Las Vegas Convention Center,MESH,1,0,0,5
@@ -337,11 +336,11 @@ P06 The Cosmopolitan | south crown II,The Cosmopolitan,FONT,1,1,0,0
 P06 The Cosmopolitan | south programme,The Cosmopolitan,MESH,1,1,0,1
 P06 Veer Towers | east lintel subline,Veer Towers,FONT,1,1,0,0
 P06 Veer Towers | east pedestrian entrance veer,Veer Towers,MESH,1,1,0,206
-P06 W Las Vegas | tower W channel,W Las Vegas,MESH,1,1,0,15
-P06 W Las Vegas | tower W channel 001,W Las Vegas,MESH,1,1,0,15
-P06 Waldorf Astoria | arrival plaque locality,Waldorf Astoria,FONT,1,1,0,0
-P06 Waldorf Astoria | arrival plaque name,Waldorf Astoria,FONT,1,1,0,0
-P06 Waldorf Astoria | arrival wall plate and interlaced WA,Waldorf Astoria,MESH,1,1,0,76
+P06 W Las Vegas | tower W channel,W Las Vegas,MESH,1,1,0,26
+P06 W Las Vegas | tower W channel 001,W Las Vegas,MESH,1,1,0,26
+P06 Waldorf Astoria | arrival plaque locality,Waldorf Astoria,MESH,1,1,0,496
+P06 Waldorf Astoria | arrival plaque name,Waldorf Astoria,MESH,1,1,0,1280
+P06 Waldorf Astoria | arrival wall plate and interlaced WA,Waldorf Astoria,MESH,1,1,0,134
 P06 | Encore | marquee pedestal,Encore,MESH,1,1,0,5
 P06 | Encore | oval crown cabinet,Encore,MESH,1,1,0,74
 P06 | Encore | oval gilded rim,Encore,MESH,1,1,0,1296
@@ -357,9 +356,6 @@ P06 | Fontainebleau | west podium blade,Fontainebleau,MESH,1,0,0,5
 P06 | Fontainebleau | west return LED,Fontainebleau,MESH,1,0,0,1
 P06 | Hard Rock worksite | circular construction emblem,Hard Rock worksite,MESH,1,1,0,432
 P06 | Hard Rock worksite | project badge,Hard Rock worksite,FONT,1,1,0,0
-P06 | Peppermill | rainbow cap tubes,Peppermill,MESH,1,0,0,252
-P06 | Peppermill | rainbow cap tubes.001,Peppermill,MESH,1,0,0,252
-P06 | Peppermill | rainbow cap tubes.002,Peppermill,MESH,1,0,0,252
 P06 | Resorts World | Crockfords crown,Resorts World,FONT,1,0,0,0
 P06 | Resorts World | brushed frame edges,Resorts World,MESH,1,0,0,54
 P06 | Resorts World | roadside city -1,Resorts World,FONT,1,0,0,0
@@ -442,13 +438,14 @@ P06 | Treasure Island | display cabinet,Treasure Island,MESH,1,1,0,5
 P06 | Treasure Island | gold fan,Treasure Island,MESH,1,1,0,9
 P06 | Treasure Island | parking lettering -1,Treasure Island,FONT,1,1,0,0
 P06 | Treasure Island | parking lettering 1,Treasure Island,FONT,1,1,0,0
+P06 | Treasure Island | resort name -1,Treasure Island,MESH,1,1,0,2516
+P06 | Treasure Island | resort name 1,Treasure Island,MESH,1,1,0,2516
 P06 | Treasure Island | ribbon lip,Treasure Island,MESH,1,1,0,432
 P06 | Treasure Island | ruby monogram returns,Treasure Island,MESH,1,1,0,102
 P06 | Treasure Island | show programme LED,Treasure Island,MESH,1,1,0,48
 P06 | Treasure Island | teal monogram faces,Treasure Island,MESH,1,1,0,102
 P06 | Trump International | gold serif porte-cochere T,Trump International,MESH,1,1,0,18
-P06 | Venetian Expo | Sands fascia channel rail,Venetian Expo,MESH,1,1,0,5
-P06 | Venetian Expo | Sands fascia letters,Venetian Expo,FONT,1,1,0,0
+P06 | Venetian Expo | Sands fascia letters,Venetian Expo,MESH,1,1,0,1554
 P06 | Westgate | city subtitle -1,Westgate,FONT,1,0,0,0
 P06 | Westgate | city subtitle 1,Westgate,FONT,1,0,0,0
 P06 | Westgate | entablature,Westgate,MESH,1,0,0,10
@@ -468,6 +465,15 @@ P06 | Wynn | moving script 1,Wynn,MESH,1,1,0,2156
 P06 | Wynn | moving | carriage gilding,Wynn,MESH,1,1,0,468
 P06 | Wynn | moving | signature carriage,Wynn,MESH,1,1,0,48
 P06 | Wynn | plinth,Wynn,MESH,1,1,0,5
+P101 ARIA | east crown illuminated script,ARIA,MESH,1,1,0,1304
+P101 Allegiant | north marquee,Allegiant Stadium,MESH,1,0,0,6207
+P101 Allegiant | south marquee,Allegiant Stadium,MESH,1,0,0,6231
+P101 Circus | Skyrise twin vertical names,Circus Circus,MESH,1,0,0,2246
+P101 Circus | West tower staggered name,Circus Circus,MESH,1,0,0,2228
+P101 Fashion Show | north Cloud crown,Fashion Show,MESH,1,1,0,1514
+P101 Fashion Show | south Cloud crown,Fashion Show,MESH,1,1,0,1514
+P101 Fontainebleau | south entry display,Fontainebleau,MESH,1,0,0,108
+P101 Fontainebleau | southwest entry display,Fontainebleau,MESH,1,0,0,980
 PH V06 | banner rails,Planet Hollywood,MESH,1,0,1,81
 PH V06 | roof letters hollywood,Planet Hollywood,FONT,1,1,0,0
 PH V06 | roof letters planet,Planet Hollywood,FONT,1,1,0,0
@@ -529,6 +535,7 @@ Paris landmarks | balloon blue gores,Paris Las Vegas,MESH,1,1,0,224
 Paris landmarks | balloon crimson band,Paris Las Vegas,MESH,1,1,0,64
 Paris landmarks | balloon gilded ribs,Paris Las Vegas,MESH,1,1,0,1664
 Paris landmarks | balloon road marquee,Paris Las Vegas,MESH,1,1,0,5
+Park MGM | Dolby Live east plaza lettering,Park MGM,MESH,1,1,0,924
 Park MGM | green crown lettering,Park MGM,FONT,1,1,0,0
 Park MGM | green crown lettering.001,Park MGM,FONT,1,1,0,0
 Park MGM | green crown lettering.002,Park MGM,FONT,1,1,0,0
@@ -544,10 +551,10 @@ Peppermill roadside | two-sided cabinet,Peppermill,MESH,1,0,0,5
 Peppermill | channel letter returns,Peppermill,MESH,1,0,0,251
 Peppermill | fascia spill,Peppermill,LIGHT,1,0,0,0
 Peppermill | illuminated rooftop letters,Peppermill,MESH,1,0,0,19
-Peppermill | roadside lounge,Peppermill,FONT,1,0,0,0
-Peppermill | roadside lounge.001,Peppermill,FONT,1,0,0,0
-Peppermill | roadside name,Peppermill,FONT,1,0,0,0
-Peppermill | roadside name.001,Peppermill,FONT,1,0,0,0
+Peppermill | roadside lounge,Peppermill,MESH,1,0,0,14962
+Peppermill | roadside lounge.001,Peppermill,MESH,1,0,0,14962
+Peppermill | roadside name,Peppermill,MESH,1,0,0,2428
+Peppermill | roadside name.001,Peppermill,MESH,1,0,0,2428
 Peppermill | sign supports,Peppermill,MESH,1,0,0,35
 Planet Hollywood street | curved boulevard display,Planet Hollywood,MESH,1,0,1,24
 Planet Hollywood street | display fascia,Planet Hollywood,MESH,1,0,1,336
@@ -592,14 +599,15 @@ Slots-A-Fun | round badge FUN,Slots-A-Fun,FONT,1,0,0,0
 Slots-A-Fun | round badge SLOTS,Slots-A-Fun,FONT,1,0,0,0
 Slots-A-Fun | round sign enamel,Slots-A-Fun,MESH,1,0,0,72
 Slots-A-Fun | street marquee cabinet,Slots-A-Fun,MESH,1,0,0,5
-T-Mobile Arena | exterior letters,T-Mobile Arena,FONT,1,1,0,0
+T-Mobile Arena | exterior letters,T-Mobile Arena,MESH,1,1,0,1529
 T-Mobile Arena | plaza video board,T-Mobile Arena,MESH,1,1,0,20
 TI | dark enamel band behind channel letters,Treasure Island,MESH,1,0,1,6
 TI | diagonal wing name,Treasure Island,FONT,1,1,0,0
 TI | west wing name,Treasure Island,FONT,1,1,0,0
 Treasure Island frontage | road marquee,Treasure Island,MESH,1,0,1,5
-Trump International | parapet name,Trump International,FONT,1,1,0,0
-Trump International | parapet name.001,Trump International,FONT,1,1,0,0
+Trump International | east parapet T,Trump International,MESH,1,1,0,86
+Trump International | parapet name,Trump International,MESH,1,1,0,675
+Trump International | parapet name.001,Trump International,MESH,1,1,0,675
 V13 Sphere | bridge entry | SPHERE,Sphere,FONT,1,1,0,0
 V13 Venetian | resort bridge entry | THE VENETIAN,The Venetian,FONT,1,1,0,0
 V13 bridge | Expo | THE VENETIAN EXPO,Venetian Expo,FONT,1,1,0,0
@@ -608,22 +616,24 @@ V13 | C O N R A D crown,Resorts World,FONT,1,0,0,0
 V13 | East blade monogram,Resorts World,FONT,1,0,0,0
 V13 | Fashion Show entrance letters,Fashion Show,FONT,1,1,0,0
 V13 | Hilton crown,Resorts World,FONT,1,0,0,0
-V13 | Resorts World crown,Resorts World,FONT,1,0,0,0
+V13 | Resorts World crown,Resorts World,MESH,1,0,0,3336
 V13 | Resorts World shopping entrance,Resorts World,FONT,1,0,0,0
-Vanderpump P06 | east H O T E L,The Vanderpump Hotel,FONT,1,1,0,0
-Vanderpump P06 | east THE,The Vanderpump Hotel,FONT,1,1,0,0
-Vanderpump P06 | east VANDERPUMP,The Vanderpump Hotel,FONT,1,1,0,0
+Vanderpump P06 | east H O T E L,The Vanderpump Hotel,MESH,1,1,0,569
+Vanderpump P06 | east THE,The Vanderpump Hotel,MESH,1,1,0,318
+Vanderpump P06 | east VANDERPUMP,The Vanderpump Hotel,MESH,1,1,0,1421
 Vanderpump P06 | east crowned shield and V,The Vanderpump Hotel,MESH,1,1,0,840
 Vanderpump P06 | south ribbon title,The Vanderpump Hotel,FONT,1,1,0,0
 Vanderpump P06 | south roof screen,The Vanderpump Hotel,MESH,1,1,0,6
 Vanderpump P06 | west crowned shield and V,The Vanderpump Hotel,MESH,1,1,0,840
 Vanderpump P06 | west roof screen,The Vanderpump Hotel,MESH,1,1,0,6
+Vanderpump | east gilt crest filigree,The Vanderpump Hotel,MESH,1,1,0,1996
 Vanderpump | restaurant fascia,The Vanderpump Hotel,FONT,1,1,0,0
 Vanderpump | roof lounge display fascia,The Vanderpump Hotel,MESH,1,1,0,40
 Vanderpump | rooftop fascia,The Vanderpump Hotel,FONT,1,1,0,0
-Vanderpump | street gable H O T E L,The Vanderpump Hotel,FONT,1,1,0,0
-Vanderpump | street gable T H E,The Vanderpump Hotel,FONT,1,1,0,0
-Vanderpump | street gable VANDERPUMP,The Vanderpump Hotel,FONT,1,1,0,0
+Vanderpump | street gable H O T E L,The Vanderpump Hotel,MESH,1,1,0,569
+Vanderpump | street gable T H E,The Vanderpump Hotel,MESH,1,1,0,318
+Vanderpump | street gable VANDERPUMP,The Vanderpump Hotel,MESH,1,1,0,1421
+Vanderpump | west gilt crest filigree,The Vanderpump Hotel,MESH,1,1,0,1996
 Vdara | northern crown lettering,Vdara,FONT,1,1,0,0
 Venetian west | canal crown lettering,The Venetian,MESH,1,1,0,1922
 Venetian west | pylon inscription 1,The Venetian,MESH,1,1,0,191

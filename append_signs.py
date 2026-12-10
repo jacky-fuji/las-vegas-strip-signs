@@ -35,6 +35,8 @@ def attach(scene, library):
     if any(c.name.startswith("Sign Pack | ") and c.name != name for c in scene.collection.children_recursive):
         raise ValueError("The city already has another sign pack. Open the original sign-free city.")
     root = next((c for c in scene.collection.children_recursive if c.name==name),None)
+    if root is not None and root.get("Sign library version") != "1.0.1":
+        raise ValueError("This scene has the previous signs. Open a fresh copy of the sign-free city to upgrade to v1.0.1.")
     loaded = root is None
     if loaded:
         with bpy.data.libraries.load(str(library),link=False) as (source,dest):
@@ -44,6 +46,9 @@ def attach(scene, library):
         root=dest.collections[0]
         if root is None:
             raise ValueError("Unable to append the sign collection.")
+        if root.get("Sign library version") != "1.0.1":
+            bpy.data.collections.remove(root)
+            raise ValueError("Select the sign library included with v1.0.1.")
         scene.collection.children.link(root)
     corrected=0
     for key in PARIS_SIGNS:

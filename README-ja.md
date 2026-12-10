@@ -1,8 +1,10 @@
 # ラスベガス・ストリップの看板パック
 
-ホテルの屋上文字、沿道のマーキー、ネオンや電光看板を、Blenderの「Las Vegas Strip | Public edition」に追加する無料パックです。Fullは48施設637点、中央ストリップを収録したLiteは38施設461点です。都市モデルは別途用意してください。
+ホテルの屋上文字、沿道のマーキー、ネオンや電光看板を、Blenderの「Las Vegas Strip | Public edition」に追加する無料パックです。Fullは48施設647点、中央ストリップを収録したLiteは38施設469点です。都市モデルは別途用意してください。
 
-[看板パック v1.0をダウンロード（ZIP・45.02 MB）](https://github.com/jacky-fuji/las-vegas-strip-signs/releases/download/v1.0.0/Las-Vegas-Strip-Signs-v1.0.zip) ／ [施設別の収録一覧](inventory.csv)
+[看板パック v1.0.1をダウンロード（ZIP・48.77 MB）](https://github.com/jacky-fuji/las-vegas-strip-signs/releases/download/v1.0.1/Las-Vegas-Strip-Signs-v1.0.1.zip) ／ [施設別の収録一覧](inventory.csv)
+
+v1.0.1でARIAの屋上を含む16施設の看板を修正しました。更新時は看板なし本体の新しいコピーを開いてアペンドしてください。[変更一覧と照合範囲](CHANGES.md)
 
 ## 本体に看板を戻す
 
@@ -16,4 +18,4 @@
 
 非公式のファン制作で、看板パックの配布は無料、商用利用は不可です。課金、寄付、支援者向けの配布はありません。ホテル各社との提携・公認や商標利用の許諾はありません。原作品や地理データには個別の利用条件が適用されます。クレジットに記載した元の都市プロジェクトのリポジトリは閲覧制限付きです。[出典とクレジット](CREDITS.md)
 
-ZIPのSHA-256は `31f19f11d0fc64459b245ae83bd4413319dd74384792cefd36ffdfed5ae43e7e` です。
+ZIPのSHA-256は `6064b3ae0e347805721c0beabeb29e1be82a30e0d66facde4e9a34bf65a1f6f5` です。

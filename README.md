@@ -1,8 +1,10 @@
 # Las Vegas Strip Signs for Blender
 
-Add resort marquees, roof lettering, neon tubes and animated displays to the sign-free **Las Vegas Strip | Public edition** Blender scene. The Full collection contains 637 objects from 48 sites. The Lite collection contains 461 objects from 38 sites within the central Strip. Both use the city's original coordinates.
+Add resort marquees, roof lettering, neon tubes and animated displays to the sign-free **Las Vegas Strip | Public edition** Blender scene. The Full collection contains 647 objects from 48 sites. The Lite collection contains 469 objects from 38 sites within the central Strip. Both use the city's original coordinates.
 
-[Download the sign pack v1.0 (ZIP, 45.02 MB)](https://github.com/jacky-fuji/las-vegas-strip-signs/releases/download/v1.0.0/Las-Vegas-Strip-Signs-v1.0.zip) · [日本語の手順](README-ja.md) · [Object inventory](inventory.csv)
+[Download the sign pack v1.0.1 (ZIP, 48.77 MB)](https://github.com/jacky-fuji/las-vegas-strip-signs/releases/download/v1.0.1/Las-Vegas-Strip-Signs-v1.0.1.zip) · [日本語の手順](README-ja.md) · [Object inventory](inventory.csv)
+
+The v1.0.1 update corrects signs at 16 facilities, including the ARIA crown. To upgrade an existing scene, start with a fresh copy of the sign-free city. [Changes and audit limits](CHANGES.md)
 
 ## Use the pack
 
@@ -18,4 +20,4 @@ Public wayfinding and station names, the Welcome sign and the Sphere's animated 
 
 This is an unofficial, free, non-commercial fan-made collection. No donation, purchase or supporter tier is required. Resort names and marks belong to their respective owners. The pack grants no trademark or endorsement rights. Upstream assets retain their individual terms. The original city project credited in the source notices is access-restricted. [Credits and data sources](CREDITS.md)
 
-The ZIP has SHA-256 `31f19f11d0fc64459b245ae83bd4413319dd74384792cefd36ffdfed5ae43e7e`. A manifest in the ZIP lists the hashes for its contents.
+The ZIP has SHA-256 `6064b3ae0e347805721c0beabeb29e1be82a30e0d66facde4e9a34bf65a1f6f5`. A manifest in the ZIP lists the hashes for its contents.

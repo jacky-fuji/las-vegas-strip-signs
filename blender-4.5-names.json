@@ -1,0 +1,62 @@
+[
+  {
+    "type": "objects",
+    "master_name": "A5 insert | Bellagio | measured south-lake marquee, belfry and cornices",
+    "blender45_name": "A5 insert | Bellagio | measured south-lake marquee, be~c3cdeb27"
+  },
+  {
+    "type": "objects",
+    "master_name": "A5 insert | Circus Circus | Big Top, pink dome lattice and Lucky marquee",
+    "blender45_name": "A5 insert | Circus Circus | Big Top, pink dome lattice~1149c764"
+  },
+  {
+    "type": "objects",
+    "master_name": "P06 Allegiant Stadium | amber sunburst on the glass-side wordmark",
+    "blender45_name": "P06 Allegiant Stadium | amber sunburst on the glass-si~2dba0cd7"
+  },
+  {
+    "type": "materials",
+    "master_name": "Hotel wash | Palazzo crown letters | Palazzo V04 | champagne gilding",
+    "blender45_name": "Hotel wash | Palazzo crown letters | Palazzo V04 | cha~f3807be8"
+  },
+  {
+    "type": "materials",
+    "master_name": "Hotel wash | Treasure Island crown inscription | Central | pale cast stone",
+    "blender45_name": "Hotel wash | Treasure Island crown inscription | Centr~feca673e"
+  },
+  {
+    "type": "materials",
+    "master_name": "Landmark finish | Forum Shops | animated copper, plum and lapis LED programme",
+    "blender45_name": "Landmark finish | Forum Shops | animated copper, plum~c28e5c49"
+  },
+  {
+    "type": "materials",
+    "master_name": "Landmark finish | Horseshoe | changing black and amber billboard",
+    "blender45_name": "Landmark finish | Horseshoe | changing black and amber~96ec0722"
+  },
+  {
+    "type": "materials",
+    "master_name": "Landmark finish | P06 LINQ | blue enamel with softly illuminated face",
+    "blender45_name": "Landmark finish | P06 LINQ | blue enamel with softly i~34189736"
+  },
+  {
+    "type": "materials",
+    "master_name": "Sign crop | A5 photo | Allegiant Stadium | measured roof skin.001",
+    "blender45_name": "Sign crop | A5 photo | Allegiant Stadium | measured ro~f3cd8688"
+  },
+  {
+    "type": "materials",
+    "master_name": "V07 | Venetian pylon letters | Venetian V05 | travertine reveals",
+    "blender45_name": "V07 | Venetian pylon letters | Venetian V05 | traverti~bc71121e"
+  },
+  {
+    "type": "meshes",
+    "master_name": "A5 insert | Circus Circus | Big Top, pink dome lattice and Lucky marquee",
+    "blender45_name": "A5 insert | Circus Circus | Big Top, pink dome lattice~1149c764"
+  },
+  {
+    "type": "meshes",
+    "master_name": "P06 Allegiant Stadium | amber sunburst on the glass-side wordmark",
+    "blender45_name": "P06 Allegiant Stadium | amber sunburst on the glass-si~2dba0cd7"
+  }
+]

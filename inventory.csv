@@ -1,0 +1,638 @@
+object,facility,type,in_full,in_lite,permanently_hidden,mesh_faces
+"A5 insert | Bellagio | measured south-lake marquee, belfry and cornices",Bellagio,MESH,1,1,0,48
+"A5 insert | Circus Circus | Big Top, pink dome lattice and Lucky marquee",Circus Circus,MESH,1,0,0,40552
+A5 insert | Luxor | boulevard obelisk and recessed signage,Luxor,MESH,1,1,0,60
+A5 photo | Allegiant Stadium | measured roof skin,Allegiant Stadium,MESH,1,0,0,4005
+A5 photo | Allegiant Stadium | measured roof skin.001,Allegiant Stadium,MESH,1,0,0,1633
+A5 photo | Las Vegas valley | aerial backdrop,Allegiant Stadium,MESH,1,0,0,2
+A5 photo | Las Vegas valley | aerial backdrop.001,T-Mobile Arena,MESH,1,1,0,1
+A5 photo | T-Mobile Arena | measured roof skin,T-Mobile Arena,MESH,1,1,0,2692
+Allegiant Stadium | exterior letters,Allegiant Stadium,FONT,1,0,0,0
+Arena V08 | T-Mobile media mesh framing,T-Mobile Arena,MESH,1,1,0,360
+Arena V08 | T-Mobile media module joints,T-Mobile Arena,MESH,1,1,0,300
+Aria | porte cochere signage,ARIA,FONT,1,0,1,0
+Athletics site | site information board,Athletics worksite,MESH,1,1,0,5
+Athletics | project board lettering,Athletics worksite,FONT,1,1,0,0
+Augustus V12 | bronze medallion,Caesars Palace,MESH,1,1,0,130
+Augustus V12 | cast name north,Caesars Palace,MESH,1,1,0,12473
+Augustus V12 | cast name south,Caesars Palace,MESH,1,1,0,12473
+Augustus V12 | laurel leaves,Caesars Palace,MESH,1,1,0,52
+Augustus V12 | medallion cast rim,Caesars Palace,MESH,1,1,0,2304
+Augustus V12 | portrait relief edge,Caesars Palace,MESH,1,1,0,40
+Augustus V12 | portrait silhouette in relief,Caesars Palace,MESH,1,1,0,2
+Bellagio V12 | lake-facing cast Bellagio lettering,Bellagio,MESH,1,1,0,1449
+Bellagio V12 | letter edge returns,Bellagio,MESH,1,1,0,358
+Bellagio | lake marquee title -1,Bellagio,MESH,1,1,0,9747
+Bellagio | lake marquee title 1,Bellagio,MESH,1,1,0,9747
+Bellagio | readerboard monogram -1,Bellagio,MESH,1,1,0,1052
+Bellagio | readerboard monogram 1,Bellagio,MESH,1,1,0,1052
+Caesars Colosseum Tower P06 | east laurel emblem,Caesars Palace,MESH,1,1,0,692
+Caesars Forum | plaza name,Caesars Forum,FONT,1,1,0,0
+Caesars corner | C,Caesars Palace,FONT,1,1,0,0
+Caesars corner | C.001,Caesars Palace,FONT,1,1,0,0
+Caesars corner | CAESARS,Caesars Palace,FONT,1,1,0,0
+Caesars corner | CAESARS PALACE,Caesars Palace,MESH,1,1,0,1052
+Caesars corner | CAESARS PALACE.001,Caesars Palace,MESH,1,1,0,1052
+Caesars corner | CAESARS.001,Caesars Palace,FONT,1,1,0,0
+Caesars corner | LAS VEGAS,Caesars Palace,FONT,1,1,0,0
+Caesars corner | LAS VEGAS.001,Caesars Palace,FONT,1,1,0,0
+Caesars corner | P A L A C E,Caesars Palace,FONT,1,1,0,0
+Caesars corner | P A L A C E.001,Caesars Palace,FONT,1,1,0,0
+"Caesars corner | limestone pier, LED cabinet and pediment",Caesars Palace,MESH,1,1,0,7140
+Carnaval Court | raised lettering,Harrah's,FONT,1,1,0,0
+Carnaval Court | script,Harrah's,FONT,1,1,0,0
+Circus | Gilded entrance cartouche,Circus Circus,MESH,1,0,0,1537
+Circus | attraction programme -1,Circus Circus,FONT,1,0,0,0
+Circus | attraction programme 1,Circus Circus,FONT,1,0,0,0
+Circus | entrance name,Circus Circus,FONT,1,0,0,0
+Circus | pylon face -1 0,Circus Circus,MESH,1,0,0,5696
+Circus | pylon face -1 1,Circus Circus,MESH,1,0,0,4838
+Circus | pylon face 1 0,Circus Circus,MESH,1,0,0,5696
+Circus | pylon face 1 1,Circus Circus,MESH,1,0,0,4838
+Circus | readerboard -1,Circus Circus,FONT,1,0,0,0
+Circus | readerboard 1,Circus Circus,FONT,1,0,0,0
+Colosseum | east entrance inscription,Caesars Palace,FONT,1,1,0,0
+Cosmopolitan | north crown letter returns,The Cosmopolitan,MESH,1,1,0,6
+Cosmopolitan | north tower identity,The Cosmopolitan,FONT,1,1,0,0
+Crystals | LOUIS VUITTON,The Shops at Crystals,FONT,1,1,0,0
+Crystals | PRADA,The Shops at Crystals,FONT,1,1,0,0
+Crystals | TOM FORD,The Shops at Crystals,FONT,1,1,0,0
+Crystals | entrance sign cabinet,The Shops at Crystals,MESH,1,1,0,5
+Crystals | street entry letters,The Shops at Crystals,FONT,1,1,0,0
+Excalibur | gate legend,Excalibur,FONT,1,1,0,0
+Facade name | ARIA,ARIA,FONT,1,0,1,0
+Facade name | Chelsea,The Cosmopolitan,FONT,1,0,1,0
+Fashion Show | curved promotional pylons,Fashion Show,MESH,1,1,0,192
+Fashion Show | curved promotional pylons.001,Fashion Show,MESH,1,1,0,192
+Fashion Show | mall marquees,Fashion Show,MESH,1,1,0,5
+Flamingo P06 | bouquet connected channel script,Flamingo,MESH,1,1,0,5420
+Flamingo P06 | entrance connected channel script,Flamingo,MESH,1,1,0,5420
+Flamingo P06 | tower connected channel script,Flamingo,MESH,1,1,0,5420
+Flamingo V06 | curved marquee apron,Flamingo,MESH,1,1,0,42
+Flamingo V06 | fan lamp borders,Flamingo,CURVE,1,1,0,0
+Flamingo V06 | fan neon capillaries,Flamingo,CURVE,1,1,0,0
+Flamingo V06 | fan neon capillaries.001,Flamingo,CURVE,1,1,0,0
+Flamingo V06 | fan neon capillaries.002,Flamingo,CURVE,1,1,0,0
+Flamingo V06 | fanned lacquer leaves,Flamingo,MESH,1,1,0,324
+Flamingo V06 | folded central plume,Flamingo,MESH,1,1,0,120
+Flamingo V06 | gilded feather sprays,Flamingo,MESH,1,1,0,1638
+Flamingo V06 | gold feather infill,Flamingo,MESH,1,1,0,108
+Flamingo V06 | incandescent bulbs,Flamingo,MESH,1,0,1,13120
+Flamingo V06 | infill lamp sockets,Flamingo,CURVE,1,1,0,0
+Flamingo V06 | jewelled central ribs,Flamingo,CURVE,1,1,0,0
+Flamingo V06 | marquee bands blue violet cove,Flamingo,CURVE,1,1,0,0
+Flamingo V06 | marquee bands coral glass,Flamingo,CURVE,1,1,0,0
+Flamingo V06 | marquee bands tangerine glass,Flamingo,CURVE,1,1,0,0
+Flamingo V06 | ruby and orange horizontal neon,Flamingo,CURVE,1,1,0,0
+Flamingo V06 | ruby and orange horizontal neon.001,Flamingo,CURVE,1,1,0,0
+Flamingo V06 | script sign posts,Flamingo,MESH,1,1,0,27
+Flamingo V06 | spray lamps,Flamingo,CURVE,1,1,0,0
+Flamingo V06 | telescoping mirror pedestal,Flamingo,MESH,1,1,0,164
+Flamingo V08 | ceramic stand-offs,Flamingo,MESH,1,1,0,4284
+Flamingo V08 | individual bulb sockets,Flamingo,MESH,1,1,0,14760
+Flamingo V08 | individual rounded glass bulbs,Flamingo,MESH,1,1,0,34648
+Flamingo V08 | individual rounded glass bulbs.001,Flamingo,MESH,1,1,0,11285
+Flamingo V08 | individual rounded glass bulbs.002,Flamingo,MESH,1,1,0,43737
+Flamingo V08 | individual rounded glass bulbs.003,Flamingo,MESH,1,1,0,10370
+Flamingo | neon spill 0,Flamingo,LIGHT,1,1,0,0
+Flamingo | neon spill 1,Flamingo,LIGHT,1,1,0,0
+Flamingo | neon spill 2,Flamingo,LIGHT,1,1,0,0
+Fontainebleau upper display | blue media fascia,Fontainebleau,MESH,1,0,0,114
+Forum Plaza | wayfinding 1,Caesars Forum,FONT,1,1,0,0
+Forum Plaza | wayfinding 2,Caesars Forum,FONT,1,1,0,0
+Forum Plaza | wayfinding 3,Caesars Forum,FONT,1,1,0,0
+Forum Shops P06 | AT CAESARS PALACE,The Forum Shops,FONT,1,1,0,0
+Forum Shops P06 | AT CAESARS PALACE.001,The Forum Shops,FONT,1,1,0,0
+Forum Shops P06 | FORUM SHOPS,The Forum Shops,FONT,1,1,0,0
+Forum Shops P06 | FORUM SHOPS.001,The Forum Shops,FONT,1,1,0,0
+Forum Shops P06 | THE,The Forum Shops,FONT,1,1,0,0
+Forum Shops P06 | THE.001,The Forum Shops,FONT,1,1,0,0
+Forum Shops P06 | double-sided cartouche,The Forum Shops,MESH,1,1,0,2257
+Forum Shops P06 | double-sided cartouche.001,The Forum Shops,MESH,1,1,0,2257
+Forum Shops P06 | entry AT CAESARS PALACE,The Forum Shops,FONT,1,1,0,0
+Forum Shops P06 | entry FORUM SHOPS,The Forum Shops,FONT,1,1,0,0
+Forum Shops P06 | entry THE,The Forum Shops,FONT,1,1,0,0
+Forum Shops P06 | twin columns and double-sided LED,The Forum Shops,MESH,1,1,0,1302
+Hard Rock site | temporary project board,Hard Rock worksite,MESH,1,1,0,5
+Hard Rock | project board lettering,Hard Rock worksite,FONT,1,1,0,0
+Harrahs P06 | north city line,Harrah's,FONT,1,1,0,0
+Harrahs P06 | north entrance LED and horizontal ribbon,Harrah's,MESH,1,1,0,18
+Harrahs P06 | north welcome card,Harrah's,FONT,1,1,0,0
+Harrahs P06 | south city line,Harrah's,FONT,1,1,0,0
+Harrahs P06 | south entrance LED and horizontal ribbon,Harrah's,MESH,1,1,0,18
+Harrahs P06 | south welcome card,Harrah's,FONT,1,1,0,0
+Harrahs V08 | Carnaval Court enamel sign backing,Harrah's,MESH,1,1,0,5
+Harrahs V08 | crest stars,Harrah's,MESH,1,1,0,80
+Harrahs V08 | showroom arched poster case,Harrah's,MESH,1,1,0,1
+Harrahs V08 | showroom poster frame,Harrah's,MESH,1,1,0,232
+Harrahs V08 | wire globe latitudes,Harrah's,MESH,1,1,0,2744
+Harrahs V08 | wire globe meridians,Harrah's,MESH,1,1,0,2576
+Harrahs | boulevard crest lettering,Harrah's,FONT,1,1,0,0
+Harrahs | guest tower crown,Harrah's,FONT,1,1,0,0
+Harrahs | guest tower crown.001,Harrah's,FONT,1,1,0,0
+Harrahs | poster house name,Harrah's,FONT,1,1,0,0
+Harrahs | poster strapline,Harrah's,FONT,1,1,0,0
+High Roller P06 | boarding entrance letters,High Roller,FONT,1,1,0,0
+"High Roller P06 | ticket hall capsule ring, fascia and LED",High Roller,MESH,1,1,0,1037
+High Roller P06 | ticket readerboard,High Roller,FONT,1,1,0,0
+Horseshoe P06 | northwest billboard and letter channel,Horseshoe,MESH,1,1,0,676
+Horseshoe P06 | northwest location card,Horseshoe,FONT,1,1,0,0
+Horseshoe P06 | northwest resort wordmark,Horseshoe,FONT,1,1,0,0
+Horseshoe P06 | southwest billboard and letter channel,Horseshoe,MESH,1,1,0,676
+Horseshoe P06 | southwest location card,Horseshoe,FONT,1,1,0,0
+Horseshoe P06 | southwest resort wordmark,Horseshoe,FONT,1,1,0,0
+Horseshoe | west blade 1,Horseshoe,MESH,1,1,0,360
+Horseshoe | west blade 2,Horseshoe,MESH,1,1,0,3432
+Horseshoe | west blade 3,Horseshoe,MESH,1,1,0,2119
+Horseshoe | west blade 4,Horseshoe,MESH,1,1,0,3818
+Horseshoe | west blade 5,Horseshoe,MESH,1,1,0,308
+Horseshoe | west blade 6,Horseshoe,MESH,1,1,0,3818
+Horseshoe | west blade 7,Horseshoe,MESH,1,1,0,360
+Horseshoe | west blade 8,Horseshoe,MESH,1,1,0,3432
+Horseshoe | west blade 9,Horseshoe,MESH,1,1,0,308
+LINQ P06 | blue tower letters,The LINQ,FONT,1,1,0,0
+LINQ P06 | concealed letter mounting channels,The LINQ,MESH,1,1,0,30
+LINQ P06 | corner THE,The LINQ,FONT,1,1,0,0
+LINQ | boulevard inscription,The LINQ,FONT,1,1,0,0
+LINQ | boulevard small THE,The LINQ,FONT,1,1,0,0
+LVCC West Hall | digital desert landscape,Las Vegas Convention Center,MESH,1,0,0,14
+LVCC West Hall | entry digital display,Las Vegas Convention Center,MESH,1,0,0,5
+LVCC | West Hall entrance lettering,Las Vegas Convention Center,FONT,1,0,0,0
+Luxor | obelisk letter -1 L,Luxor,FONT,1,1,0,0
+Luxor | obelisk letter -1 O,Luxor,FONT,1,1,0,0
+Luxor | obelisk letter -1 R,Luxor,FONT,1,1,0,0
+Luxor | obelisk letter -1 U,Luxor,FONT,1,1,0,0
+Luxor | obelisk letter -1 X,Luxor,FONT,1,1,0,0
+Luxor | obelisk letter 1 L,Luxor,FONT,1,1,0,0
+Luxor | obelisk letter 1 O,Luxor,FONT,1,1,0,0
+Luxor | obelisk letter 1 R,Luxor,FONT,1,1,0,0
+Luxor | obelisk letter 1 U,Luxor,FONT,1,1,0,0
+Luxor | obelisk letter 1 X,Luxor,FONT,1,1,0,0
+MGM LED | Las Vegas,MGM Grand,FONT,1,1,0,0
+MGM LED | Las Vegas.001,MGM Grand,FONT,1,1,0,0
+MGM LED | resort card,MGM Grand,FONT,1,1,0,0
+MGM LED | resort card.001,MGM Grand,FONT,1,1,0,0
+MGM LED | theatre caption,MGM Grand,FONT,1,1,0,0
+MGM LED | theatre caption.001,MGM Grand,FONT,1,1,0,0
+MGM Strip marquee | sampled roof,MGM Grand,MESH,1,0,1,448
+MGM V08 | LED cabinet seams,MGM Grand,MESH,1,1,0,80
+MGM V08 | LED louvres,MGM Grand,MESH,1,1,0,660
+MGM V08 | dark LED modules,MGM Grand,MESH,1,1,0,4
+MGM V08 | pylon enamel piers,MGM Grand,MESH,1,1,0,20
+MGM V08 | pylon screen cabinets,MGM Grand,MESH,1,1,0,20
+MGM V08 | pylon standing joints,MGM Grand,MESH,1,1,0,320
+MGM V08 | show display amber ribbons,MGM Grand,MESH,1,1,0,1600
+MGM V08 | show display amber ribbons.001,MGM Grand,MESH,1,1,0,9280
+MGM entrance lion | Continuous bronze figure,MGM Grand,MESH,1,1,0,45118
+"MGM entrance lion | Mane, eyes, muzzle and tail",MGM Grand,MESH,1,1,0,8715
+MGM marquee | recessed display,MGM Grand,MESH,1,0,1,10
+MGM marquee | stepped pylons,MGM Grand,MESH,1,0,1,15
+Mandalay Bay | parapet name,Mandalay Bay,FONT,1,0,1,0
+Mandalay Bay | parapet name.001,Mandalay Bay,FONT,1,0,1,0
+Mandalay Bay | parapet name.002,Mandalay Bay,FONT,1,0,1,0
+Mandalay Bay | parapet name.003,Mandalay Bay,FONT,1,0,1,0
+Miracle Mile P06 | lower lime letters,Planet Hollywood,FONT,1,1,0,0
+Miracle Mile P06 | upper ivory letters,Planet Hollywood,FONT,1,1,0,0
+NYNY marquee | Cast name and programme faces north,New York-New York,MESH,1,1,0,3251
+NYNY marquee | Cast name and programme faces south,New York-New York,MESH,1,1,0,3251
+NYNY marquee | Deco pylons and stepped name cabinets,New York-New York,MESH,1,1,0,509
+NYNY marquee | event panel north,New York-New York,FONT,1,1,0,0
+NYNY marquee | event panel south,New York-New York,FONT,1,1,0,0
+NYNY marquee | poster title north,New York-New York,FONT,1,1,0,0
+NYNY marquee | poster title south,New York-New York,FONT,1,1,0,0
+NYNY marquee | street ticker north,New York-New York,FONT,1,1,0,0
+NYNY marquee | street ticker south,New York-New York,FONT,1,1,0,0
+Nobu P06 | east facade HOTEL,Nobu Hotel,FONT,1,1,0,0
+Nobu P06 | east facade brush letters and limestone panel,Nobu Hotel,MESH,1,1,0,128
+P01 | Fontainebleau LED crown letter,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.001,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.002,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.003,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.004,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.005,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.006,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.007,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.008,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.009,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.010,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.011,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.012,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.013,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.014,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.015,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.016,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.017,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.018,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.019,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.020,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.021,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.022,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.023,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.024,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.025,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.026,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.027,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.028,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.029,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.030,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.031,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.032,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.033,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.034,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.035,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.036,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.037,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.038,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.039,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.040,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.041,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.042,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.043,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.044,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.045,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.046,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.047,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.048,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.049,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.050,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau LED crown letter.051,Fontainebleau,FONT,1,0,0,0
+P01 | Fontainebleau arrival name,Fontainebleau,FONT,1,0,0,0
+P01 | S A H A R A tower letters,SAHARA,FONT,1,0,0,0
+P01 | STRAT deck lettering,The STRAT,FONT,1,0,0,0
+P01 | STRAT deck lettering.001,The STRAT,FONT,1,0,0,0
+P01 | THE STRAT tower letters,The STRAT,FONT,1,0,0,0
+P01 | WESTGATE tower letters,Westgate,FONT,1,0,0,0
+P01 | Westgate upper south letters,Westgate,FONT,1,0,0,0
+P04 ARIA | drop off entrance,ARIA,FONT,1,0,1,0
+P04 Caesars | Bronze roundel wreaths,Caesars Palace,MESH,1,1,0,279
+P04 Caesars | Roundel bosses,Caesars Palace,MESH,1,1,0,279
+P04 Julius | Gilded gable roundel,Caesars Palace,MESH,1,1,0,576
+P04 Julius | east pediment lettering,Caesars Palace,MESH,1,1,0,12473
+P04 Park | canopy fascia letters,Park MGM,FONT,1,1,0,0
+P04 Park | food hall fascia letters,Park MGM,FONT,1,1,0,0
+P06 ARIA | boulevard cabinet and supports,ARIA,MESH,1,1,0,30
+P06 ARIA | drop off entrance custom wordmark,ARIA,MESH,1,1,0,2420
+P06 ARIA | north channel letters and bezel,ARIA,MESH,1,1,0,2438
+P06 ARIA | north programme,ARIA,MESH,1,1,0,1
+P06 ARIA | porte cochere signage custom wordmark,ARIA,MESH,1,1,0,2420
+P06 ARIA | south channel letters and bezel,ARIA,MESH,1,1,0,2438
+P06 ARIA | south programme,ARIA,MESH,1,1,0,1
+P06 Allegiant Stadium | amber sunburst on the glass-side wordmark,Allegiant Stadium,MESH,1,0,0,85
+P06 Cosmo | Boulevard crown monogram,The Cosmopolitan,MESH,1,1,0,422
+P06 Cosmo | Boulevard crown monogram mountings,The Cosmopolitan,MESH,1,1,0,60
+P06 Cosmo | Chelsea north crown,The Cosmopolitan,MESH,1,1,0,1910
+P06 Cosmo | Chelsea north crown mountings,The Cosmopolitan,MESH,1,1,0,60
+P06 Cosmo | east entry lettering,The Cosmopolitan,MESH,1,1,0,1910
+P06 Cosmo | east entry lettering mountings,The Cosmopolitan,MESH,1,1,0,48
+P06 Cosmo | east entry subtitle,The Cosmopolitan,MESH,1,1,0,1619
+P06 Excalibur | north panel DINING,Excalibur,FONT,1,1,0,0
+P06 Excalibur | north panel LIVE,Excalibur,FONT,1,1,0,0
+P06 Excalibur | north panel OF KINGS,Excalibur,FONT,1,1,0,0
+P06 Excalibur | north panel ON STAGE,Excalibur,FONT,1,1,0,0
+P06 Excalibur | north panel TOURNAMENT,Excalibur,FONT,1,1,0,0
+P06 Excalibur | north poster cabinets and sword,Excalibur,MESH,1,1,0,1357
+P06 Excalibur | south panel DINING,Excalibur,FONT,1,1,0,0
+P06 Excalibur | south panel LIVE,Excalibur,FONT,1,1,0,0
+P06 Excalibur | south panel OF KINGS,Excalibur,FONT,1,1,0,0
+P06 Excalibur | south panel ON STAGE,Excalibur,FONT,1,1,0,0
+P06 Excalibur | south panel TOURNAMENT,Excalibur,FONT,1,1,0,0
+P06 Excalibur | south poster cabinets and sword,Excalibur,MESH,1,1,0,1357
+P06 Excalibur | twin turret caps and rolled red ribbon,Excalibur,MESH,1,1,0,505
+P06 MGM Grand | Conference Center walking lion,MGM Grand,MESH,1,1,0,44
+P06 MGM Grand | Grand Garden Arena canopy letters,MGM Grand,FONT,1,1,0,0
+P06 MGM Grand | Grand Garden teal letter fascia,MGM Grand,MESH,1,1,0,6
+P06 MGM Grand | Marquee Ballroom courtyard lion and raised name,MGM Grand,MESH,1,1,0,2072
+P06 MGM Grand | conference wall MGM,MGM Grand,FONT,1,1,0,0
+P06 MGM Grand | conference wall lower line,MGM Grand,FONT,1,1,0,0
+P06 MGM Grand | conference wall middle line,MGM Grand,FONT,1,1,0,0
+P06 MGM Grand | north gilt lion head and border,MGM Grand,MESH,1,1,0,678
+P06 MGM Grand | north programme,MGM Grand,MESH,1,1,0,1
+P06 MGM Grand | six tower lion head medallions,MGM Grand,MESH,1,1,0,23580
+P06 MGM Grand | south gilt lion head and border,MGM Grand,MESH,1,1,0,678
+P06 MGM Grand | south programme,MGM Grand,MESH,1,1,0,1
+P06 Mandalay Bay | Roman parapet letters,Mandalay Bay,MESH,1,1,0,740
+P06 Mandalay Bay | Roman parapet letters 001,Mandalay Bay,MESH,1,1,0,740
+P06 Mandalay Bay | Roman parapet letters 002,Mandalay Bay,MESH,1,1,0,740
+P06 Mandalay Bay | Roman parapet letters 003,Mandalay Bay,MESH,1,1,0,740
+P06 Mandalay Bay | boulevard cabinet and supports,Mandalay Bay,MESH,1,1,0,114
+P06 Mandalay Bay | north channel letters and bezel,Mandalay Bay,MESH,1,1,0,758
+P06 Mandalay Bay | north programme,Mandalay Bay,MESH,1,1,0,1
+P06 Mandalay Bay | south channel letters and bezel,Mandalay Bay,MESH,1,1,0,758
+P06 Mandalay Bay | south programme,Mandalay Bay,MESH,1,1,0,1
+P06 New York-New York | north programme,New York-New York,MESH,1,1,0,1
+P06 New York-New York | south programme,New York-New York,MESH,1,1,0,1
+P06 Park MGM | boulevard cabinet and supports,Park MGM,MESH,1,1,0,726
+P06 Park MGM | north channel letters and bezel,Park MGM,MESH,1,1,0,1094
+P06 Park MGM | north programme,Park MGM,MESH,1,1,0,1
+P06 Park MGM | south channel letters and bezel,Park MGM,MESH,1,1,0,1094
+P06 Park MGM | south programme,Park MGM,MESH,1,1,0,1
+P06 The Cosmopolitan | boulevard cabinet and supports,The Cosmopolitan,MESH,1,1,0,30
+P06 The Cosmopolitan | north channel letters and bezel,The Cosmopolitan,MESH,1,1,0,18
+P06 The Cosmopolitan | north crown I,The Cosmopolitan,FONT,1,1,0,0
+P06 The Cosmopolitan | north crown II,The Cosmopolitan,FONT,1,1,0,0
+P06 The Cosmopolitan | north programme,The Cosmopolitan,MESH,1,1,0,1
+P06 The Cosmopolitan | south channel letters and bezel,The Cosmopolitan,MESH,1,1,0,18
+P06 The Cosmopolitan | south crown I,The Cosmopolitan,FONT,1,1,0,0
+P06 The Cosmopolitan | south crown II,The Cosmopolitan,FONT,1,1,0,0
+P06 The Cosmopolitan | south programme,The Cosmopolitan,MESH,1,1,0,1
+P06 Veer Towers | east lintel subline,Veer Towers,FONT,1,1,0,0
+P06 Veer Towers | east pedestrian entrance veer,Veer Towers,MESH,1,1,0,206
+P06 W Las Vegas | tower W channel,W Las Vegas,MESH,1,1,0,15
+P06 W Las Vegas | tower W channel 001,W Las Vegas,MESH,1,1,0,15
+P06 Waldorf Astoria | arrival plaque locality,Waldorf Astoria,FONT,1,1,0,0
+P06 Waldorf Astoria | arrival plaque name,Waldorf Astoria,FONT,1,1,0,0
+P06 Waldorf Astoria | arrival wall plate and interlaced WA,Waldorf Astoria,MESH,1,1,0,76
+P06 | Encore | marquee pedestal,Encore,MESH,1,1,0,5
+P06 | Encore | oval crown cabinet,Encore,MESH,1,1,0,74
+P06 | Encore | oval gilded rim,Encore,MESH,1,1,0,1296
+P06 | Encore | oval pin lights,Encore,MESH,1,1,0,1008
+P06 | Encore | oval signature -1,Encore,MESH,1,1,0,2362
+P06 | Encore | oval signature 1,Encore,MESH,1,1,0,2362
+P06 | Encore | tapered frame,Encore,MESH,1,1,0,8
+P06 | Encore | twin readerboards,Encore,MESH,1,1,0,48
+P06 | Fontainebleau | arrival sign rail,Fontainebleau,MESH,1,0,0,5
+P06 | Fontainebleau | bowtie crown,Fontainebleau,MESH,1,0,0,20
+P06 | Fontainebleau | north and south screens,Fontainebleau,MESH,1,0,0,48
+P06 | Fontainebleau | west podium blade,Fontainebleau,MESH,1,0,0,5
+P06 | Fontainebleau | west return LED,Fontainebleau,MESH,1,0,0,1
+P06 | Hard Rock worksite | circular construction emblem,Hard Rock worksite,MESH,1,1,0,432
+P06 | Hard Rock worksite | project badge,Hard Rock worksite,FONT,1,1,0,0
+P06 | Peppermill | rainbow cap tubes,Peppermill,MESH,1,0,0,252
+P06 | Peppermill | rainbow cap tubes.001,Peppermill,MESH,1,0,0,252
+P06 | Peppermill | rainbow cap tubes.002,Peppermill,MESH,1,0,0,252
+P06 | Resorts World | Crockfords crown,Resorts World,FONT,1,0,0,0
+P06 | Resorts World | brushed frame edges,Resorts World,MESH,1,0,0,54
+P06 | Resorts World | roadside city -1,Resorts World,FONT,1,0,0,0
+P06 | Resorts World | roadside city 1,Resorts World,FONT,1,0,0,0
+P06 | Resorts World | roadside digital face,Resorts World,MESH,1,0,0,48
+P06 | Resorts World | roadside media cabinet,Resorts World,MESH,1,0,0,5
+P06 | Resorts World | roadside resort name -1,Resorts World,FONT,1,0,0,0
+P06 | Resorts World | roadside resort name 1,Resorts World,FONT,1,0,0,0
+P06 | SAHARA | buried plinth,SAHARA,MESH,1,0,0,5
+P06 | SAHARA | city subtitle -1,SAHARA,FONT,1,0,0,0
+P06 | SAHARA | city subtitle 1,SAHARA,FONT,1,0,0,0
+P06 | SAHARA | flame insignia,SAHARA,MESH,1,0,0,216
+P06 | SAHARA | marquee body,SAHARA,MESH,1,0,0,8
+P06 | SAHARA | metal reveals,SAHARA,MESH,1,0,0,36
+P06 | SAHARA | upper spaced face -1,SAHARA,FONT,1,0,0,0
+P06 | SAHARA | upper spaced face 1,SAHARA,FONT,1,0,0,0
+P06 | SAHARA | video wall,SAHARA,MESH,1,0,0,48
+P06 | The Palazzo | Shoppes display backing,The Palazzo,MESH,1,1,0,5
+P06 | The Palazzo | Shoppes gilded returns,The Palazzo,MESH,1,1,0,18
+P06 | The Palazzo | Shoppes junction LED,The Palazzo,MESH,1,1,0,24
+P06 | The Palazzo | arch monogram -1,The Palazzo,FONT,1,1,0,0
+P06 | The Palazzo | arch monogram 1,The Palazzo,FONT,1,1,0,0
+P06 | The Palazzo | bronze rooftop arch,The Palazzo,MESH,1,1,0,450
+P06 | The Palazzo | capital name -1,The Palazzo,FONT,1,1,0,0
+P06 | The Palazzo | capital name 1,The Palazzo,FONT,1,1,0,0
+P06 | The Palazzo | cornice and side returns,The Palazzo,MESH,1,1,0,5
+P06 | The Palazzo | cornice mouldings,The Palazzo,MESH,1,1,0,40
+P06 | The Palazzo | gilded P medallion,The Palazzo,MESH,1,1,0,648
+P06 | The Palazzo | junction lower inscription,The Palazzo,FONT,1,1,0,0
+P06 | The Palazzo | junction upper inscription,The Palazzo,FONT,1,1,0,0
+P06 | The Palazzo | lower portrait LED,The Palazzo,MESH,1,1,0,48
+P06 | The Palazzo | pier,The Palazzo,MESH,1,1,0,5
+P06 | The Palazzo | pier capital,The Palazzo,MESH,1,1,0,5
+P06 | The Palazzo | short LED returns,The Palazzo,MESH,1,1,0,2
+P06 | The Palazzo | transition plinth,The Palazzo,MESH,1,1,0,5
+P06 | The Palazzo | upper horizontal LED,The Palazzo,MESH,1,1,0,48
+P06 | The STRAT | parallel routed STRAT wordmark,The STRAT,MESH,1,0,0,432
+P06 | The STRAT | podium display housing,The STRAT,MESH,1,0,0,5
+P06 | The STRAT | podium prefix,The STRAT,FONT,1,0,0,0
+P06 | The STRAT | podium programme,The STRAT,MESH,1,0,0,24
+P06 | The Venetian | astronomical clock inset,The Venetian,MESH,1,1,0,66
+P06 | The Venetian | clock hands,The Venetian,MESH,1,1,0,18
+P06 | The Venetian | clocktower lower frame,The Venetian,MESH,1,1,0,360
+P06 | The Venetian | clocktower lower frame.001,The Venetian,MESH,1,1,0,360
+P06 | The Venetian | clocktower lower frame.002,The Venetian,MESH,1,1,0,360
+P06 | The Venetian | clocktower northwest LED,The Venetian,MESH,1,1,0,40
+P06 | The Venetian | clocktower northwest sign backing,The Venetian,MESH,1,1,0,5
+P06 | The Venetian | clocktower south LED,The Venetian,MESH,1,1,0,40
+P06 | The Venetian | clocktower south name,The Venetian,FONT,1,1,0,0
+P06 | The Venetian | clocktower south sign backing,The Venetian,MESH,1,1,0,5
+P06 | The Venetian | clocktower upper coping,The Venetian,MESH,1,1,0,5
+P06 | The Venetian | clocktower upper coping.001,The Venetian,MESH,1,1,0,5
+P06 | The Venetian | clocktower upper coping.002,The Venetian,MESH,1,1,0,5
+P06 | The Venetian | clocktower west LED,The Venetian,MESH,1,1,0,40
+P06 | The Venetian | clocktower west name,The Venetian,FONT,1,1,0,0
+P06 | The Venetian | clocktower west sign backing,The Venetian,MESH,1,1,0,5
+P06 | The Venetian | forecourt name -1,The Venetian,FONT,1,1,0,0
+P06 | The Venetian | forecourt name 1,The Venetian,FONT,1,1,0,0
+P06 | The Venetian | forecourt subtitle -1,The Venetian,FONT,1,1,0,0
+P06 | The Venetian | forecourt subtitle 1,The Venetian,FONT,1,1,0,0
+P06 | The Venetian | gilded clock bezel,The Venetian,MESH,1,1,0,576
+P06 | The Venetian | gilded clock hours,The Venetian,MESH,1,1,0,108
+P06 | The Venetian | lion book,The Venetian,MESH,1,1,0,6
+P06 | The Venetian | lion book.001,The Venetian,MESH,1,1,0,6
+P06 | The Venetian | lion book.002,The Venetian,MESH,1,1,0,12
+P06 | The Venetian | lion relief,The Venetian,MESH,1,1,0,38
+P06 | The Venetian | lion relief.001,The Venetian,MESH,1,1,0,38
+P06 | The Venetian | lion relief.002,The Venetian,MESH,1,1,0,76
+P06 | The Venetian | mane recesses,The Venetian,MESH,1,1,0,36
+P06 | The Venetian | mane recesses.001,The Venetian,MESH,1,1,0,36
+P06 | The Venetian | mane recesses.002,The Venetian,MESH,1,1,0,72
+P06 | The Venetian | motor court limestone monument,The Venetian,MESH,1,1,0,20
+P06 | The Venetian | name panel,The Venetian,MESH,1,1,0,10
+P06 | The Venetian | shopping plaque -1,The Venetian,FONT,1,1,0,0
+P06 | The Venetian | shopping plaque 1,The Venetian,FONT,1,1,0,0
+P06 | The Venetian | stepped lion pinions,The Venetian,MESH,1,1,0,35
+P06 | The Venetian | stepped lion pinions.001,The Venetian,MESH,1,1,0,35
+P06 | The Venetian | stepped lion pinions.002,The Venetian,MESH,1,1,0,70
+P06 | Treasure Island | display cabinet,Treasure Island,MESH,1,1,0,5
+P06 | Treasure Island | gold fan,Treasure Island,MESH,1,1,0,9
+P06 | Treasure Island | parking lettering -1,Treasure Island,FONT,1,1,0,0
+P06 | Treasure Island | parking lettering 1,Treasure Island,FONT,1,1,0,0
+P06 | Treasure Island | ribbon lip,Treasure Island,MESH,1,1,0,432
+P06 | Treasure Island | ruby monogram returns,Treasure Island,MESH,1,1,0,102
+P06 | Treasure Island | show programme LED,Treasure Island,MESH,1,1,0,48
+P06 | Treasure Island | teal monogram faces,Treasure Island,MESH,1,1,0,102
+P06 | Trump International | gold serif porte-cochere T,Trump International,MESH,1,1,0,18
+P06 | Venetian Expo | Sands fascia channel rail,Venetian Expo,MESH,1,1,0,5
+P06 | Venetian Expo | Sands fascia letters,Venetian Expo,FONT,1,1,0,0
+P06 | Westgate | city subtitle -1,Westgate,FONT,1,0,0,0
+P06 | Westgate | city subtitle 1,Westgate,FONT,1,0,0,0
+P06 | Westgate | entablature,Westgate,MESH,1,0,0,10
+P06 | Westgate | flared steel body,Westgate,MESH,1,0,0,10
+P06 | Westgate | fluted side stiles,Westgate,MESH,1,0,0,108
+P06 | Westgate | folded fan blades,Westgate,MESH,1,0,0,35
+P06 | Westgate | folded fan blades.001,Westgate,MESH,1,0,0,28
+P06 | Westgate | portrait media,Westgate,MESH,1,0,0,48
+P06 | Westgate | raised gold caps -1,Westgate,FONT,1,0,0,0
+P06 | Westgate | raised gold caps 1,Westgate,FONT,1,0,0,0
+P06 | Wynn | bronze end channels,Wynn,MESH,1,1,0,108
+P06 | Wynn | concave LED walls,Wynn,MESH,1,1,0,48
+P06 | Wynn | concave cabinet,Wynn,MESH,1,1,0,5
+P06 | Wynn | horizontal cap mouldings,Wynn,MESH,1,1,0,1260
+P06 | Wynn | moving script -1,Wynn,MESH,1,1,0,2156
+P06 | Wynn | moving script 1,Wynn,MESH,1,1,0,2156
+P06 | Wynn | moving | carriage gilding,Wynn,MESH,1,1,0,468
+P06 | Wynn | moving | signature carriage,Wynn,MESH,1,1,0,48
+P06 | Wynn | plinth,Wynn,MESH,1,1,0,5
+PH V06 | banner rails,Planet Hollywood,MESH,1,0,1,81
+PH V06 | roof letters hollywood,Planet Hollywood,FONT,1,1,0,0
+PH V06 | roof letters planet,Planet Hollywood,FONT,1,1,0,0
+PH V06 | sign posts,Planet Hollywood,MESH,1,1,0,114
+PH V06 | touring show banners,Planet Hollywood,MESH,1,0,1,7
+PH V06 | touring show banners.001,Planet Hollywood,MESH,1,0,1,2
+PH V08 | banner carrier bars,Planet Hollywood,MESH,1,1,0,36
+PH V08 | banner edge cables,Planet Hollywood,MESH,1,1,0,36
+PH V08 | banner return brackets,Planet Hollywood,MESH,1,1,0,168
+PH V08 | canopy wordmark,Planet Hollywood,FONT,1,1,0,0
+PH V08 | concert poster,Planet Hollywood,MESH,1,1,0,1
+PH V08 | concert poster cabinet,Planet Hollywood,MESH,1,1,0,5
+PH V08 | continuous tensioned banner,Planet Hollywood,MESH,1,1,0,1
+PH V08 | continuous tensioned banner.001,Planet Hollywood,MESH,1,1,0,1
+PH V08 | curved street LED,Planet Hollywood,MESH,1,1,0,48
+PH V08 | folded display endcaps,Planet Hollywood,MESH,1,1,0,4
+PH V08 | poster framing,Planet Hollywood,MESH,1,1,0,10
+PH V08 | rim of display cabinet,Planet Hollywood,MESH,1,1,0,672
+PH V08 | shop name on metal fascia,Planet Hollywood,MESH,1,1,0,1
+Palazzo V11 | north pylon letter 1,The Palazzo,MESH,1,1,0,990
+Palazzo V11 | north pylon letter 2,The Palazzo,MESH,1,1,0,171
+Palazzo V11 | north pylon letter 3,The Palazzo,MESH,1,1,0,122
+Palazzo V11 | north pylon letter 4,The Palazzo,MESH,1,1,0,171
+Palazzo V11 | north pylon letter 5,The Palazzo,MESH,1,1,0,122
+Palazzo V11 | north pylon letter 6,The Palazzo,MESH,1,1,0,122
+Palazzo V11 | north pylon letter 7,The Palazzo,MESH,1,1,0,2376
+Palazzo V11 | west crown serif lettering,The Palazzo,MESH,1,1,0,4074
+Palazzo | pylon letter 1.001,The Palazzo,FONT,1,1,0,0
+Palazzo | pylon letter 2.001,The Palazzo,FONT,1,1,0,0
+Palazzo | pylon letter 3.001,The Palazzo,FONT,1,1,0,0
+Palazzo | pylon letter 4.001,The Palazzo,FONT,1,1,0,0
+Palazzo | pylon letter 5.001,The Palazzo,FONT,1,1,0,0
+Palazzo | pylon letter 6.001,The Palazzo,FONT,1,1,0,0
+Palazzo | pylon letter 7.001,The Palazzo,FONT,1,1,0,0
+Paris V08 | Paris balloon gold festoons,Paris Las Vegas,MESH,1,1,0,1792
+Paris V08 | Paris channel lamp lenses,Paris Las Vegas,MESH,1,1,0,1984
+Paris V08 | Paris crimson lozenges,Paris Las Vegas,MESH,1,1,0,64
+Paris V08 | Paris festoon lamp beads,Paris Las Vegas,MESH,1,1,0,1296
+Paris V08 | Paris gilt band margins,Paris Las Vegas,MESH,1,1,0,3584
+Paris V08 | Paris gilt fretwork,Paris Las Vegas,MESH,1,1,0,2048
+Paris V08 | Paris meridian neon,Paris Las Vegas,MESH,1,1,0,1152
+Paris V08 | Paris ruby band neon,Paris Las Vegas,MESH,1,1,0,1536
+Paris V08 | Paris script inner tubes,Paris Las Vegas,MESH,1,1,0,2736
+Paris V08 | Paris script red channels,Paris Las Vegas,MESH,1,1,0,2736
+Paris V08 | Paris sun medallions,Paris Las Vegas,MESH,1,1,0,96
+Paris V08 | Paris sunburst rays,Paris Las Vegas,MESH,1,1,0,560
+Paris V10 | awning menu 0,Paris Las Vegas,FONT,1,1,0,0
+Paris V10 | awning menu 1,Paris Las Vegas,FONT,1,1,0,0
+Paris V10 | awning menu 2,Paris Las Vegas,FONT,1,1,0,0
+Paris V10 | awning menu 3,Paris Las Vegas,FONT,1,1,0,0
+Paris V10 | bistro awning title,Paris Las Vegas,FONT,1,1,0,0
+Paris V10 | court entrance inscription,Paris Las Vegas,FONT,1,1,0,0
+Paris V10 | restaurant lettering 1,Paris Las Vegas,FONT,1,1,0,0
+Paris V10 | restaurant lettering 2,Paris Las Vegas,FONT,1,1,0,0
+Paris V10 | restaurant lettering 3,Paris Las Vegas,FONT,1,1,0,0
+Paris V10 | restaurant lettering 4,Paris Las Vegas,FONT,1,1,0,0
+Paris balloon | road lettering,Paris Las Vegas,FONT,1,0,1,0
+Paris landmarks | balloon blue gores,Paris Las Vegas,MESH,1,1,0,224
+Paris landmarks | balloon crimson band,Paris Las Vegas,MESH,1,1,0,64
+Paris landmarks | balloon gilded ribs,Paris Las Vegas,MESH,1,1,0,1664
+Paris landmarks | balloon road marquee,Paris Las Vegas,MESH,1,1,0,5
+Park MGM | green crown lettering,Park MGM,FONT,1,1,0,0
+Park MGM | green crown lettering.001,Park MGM,FONT,1,1,0,0
+Park MGM | green crown lettering.002,Park MGM,FONT,1,1,0,0
+Park MGM | green crown lettering.003,Park MGM,FONT,1,1,0,0
+Park MGM | green crown lettering.004,Park MGM,FONT,1,1,0,0
+Park MGM | green crown lettering.005,Park MGM,FONT,1,1,0,0
+Peppermill roadside | dark face inset,Peppermill,MESH,1,0,0,5
+Peppermill roadside | dark face inset.001,Peppermill,MESH,1,0,0,5
+Peppermill roadside | illuminated cabinet face,Peppermill,MESH,1,0,0,5
+Peppermill roadside | illuminated cabinet face.001,Peppermill,MESH,1,0,0,5
+Peppermill roadside | stone piers,Peppermill,MESH,1,0,0,10
+Peppermill roadside | two-sided cabinet,Peppermill,MESH,1,0,0,5
+Peppermill | channel letter returns,Peppermill,MESH,1,0,0,251
+Peppermill | fascia spill,Peppermill,LIGHT,1,0,0,0
+Peppermill | illuminated rooftop letters,Peppermill,MESH,1,0,0,19
+Peppermill | roadside lounge,Peppermill,FONT,1,0,0,0
+Peppermill | roadside lounge.001,Peppermill,FONT,1,0,0,0
+Peppermill | roadside name,Peppermill,FONT,1,0,0,0
+Peppermill | roadside name.001,Peppermill,FONT,1,0,0,0
+Peppermill | sign supports,Peppermill,MESH,1,0,0,35
+Planet Hollywood street | curved boulevard display,Planet Hollywood,MESH,1,0,1,24
+Planet Hollywood street | display fascia,Planet Hollywood,MESH,1,0,1,336
+Plaza | bronze laurel emblem,Caesars Forum,MESH,1,1,0,296
+Public | Augustus roof name.002,Caesars Palace,MESH,1,1,0,1052
+Public | Augustus roof name.003,Caesars Palace,MESH,1,1,0,1052
+Public | Encore | facade name | east,Encore,MESH,1,1,0,2362
+Public | Encore | facade name | west,Encore,MESH,1,1,0,2362
+Public | MGM marquee,MGM Grand,FONT,1,1,0,0
+Public | MGM marquee.001,MGM Grand,FONT,1,1,0,0
+Public | MGM tower inscription,MGM Grand,CURVE,1,1,0,0
+Public | MGM tower inscription.001,MGM Grand,CURVE,1,1,0,0
+Public | MGM tower inscription.002,MGM Grand,CURVE,1,1,0,0
+Public | MGM tower inscription.003,MGM Grand,CURVE,1,1,0,0
+Public | MGM tower inscription.004,MGM Grand,CURVE,1,1,0,0
+Public | MGM tower inscription.005,MGM Grand,CURVE,1,1,0,0
+Public | Octavius roof name,Caesars Palace,MESH,1,1,0,1052
+Public | Octavius roof name.001,Caesars Palace,MESH,1,1,0,1052
+Public | Octavius roof name.002,Caesars Palace,MESH,1,1,0,1052
+Public | Octavius roof name.003,Caesars Palace,MESH,1,1,0,1052
+Public | Palace Tower roof name,Caesars Palace,MESH,1,1,0,1052
+Public | Palace Tower roof name.001,Caesars Palace,MESH,1,1,0,1052
+Public | Palace Tower roof name.002,Caesars Palace,MESH,1,1,0,1052
+Public | Palace Tower roof name.003,Caesars Palace,MESH,1,1,0,1052
+Public | Treasure Island frontage,Treasure Island,FONT,1,0,1,0
+Public | Wynn | facade name | east,Wynn,MESH,1,1,0,2156
+Public | Wynn | facade name | west,Wynn,MESH,1,1,0,2156
+Resorts World podium | curved lower media bands,Resorts World,MESH,1,0,0,104
+Resorts World towers | east portrait display,Resorts World,MESH,1,0,0,1
+Resorts World towers | west curved display mesh,Resorts World,MESH,1,0,0,4340
+Sands Avenue | nine outdoor display blades,Venetian Expo,MESH,1,1,0,45
+Slots-A-Fun | crown script,Slots-A-Fun,FONT,1,0,0,0
+Slots-A-Fun | fascia letters,Slots-A-Fun,FONT,1,0,0,0
+Slots-A-Fun | illuminated badge rims cool strip,Slots-A-Fun,MESH,1,0,0,576
+Slots-A-Fun | illuminated badge rims gold,Slots-A-Fun,MESH,1,0,0,576
+Slots-A-Fun | individual marquee bulbs,Slots-A-Fun,MESH,1,0,0,2520
+Slots-A-Fun | marquee reflection,Slots-A-Fun,LIGHT,1,0,0,0
+Slots-A-Fun | marquee shadowline,Slots-A-Fun,MESH,1,0,0,5
+Slots-A-Fun | outer street name,Slots-A-Fun,FONT,1,0,0,0
+Slots-A-Fun | round badge A,Slots-A-Fun,FONT,1,0,0,0
+Slots-A-Fun | round badge FUN,Slots-A-Fun,FONT,1,0,0,0
+Slots-A-Fun | round badge SLOTS,Slots-A-Fun,FONT,1,0,0,0
+Slots-A-Fun | round sign enamel,Slots-A-Fun,MESH,1,0,0,72
+Slots-A-Fun | street marquee cabinet,Slots-A-Fun,MESH,1,0,0,5
+T-Mobile Arena | exterior letters,T-Mobile Arena,FONT,1,1,0,0
+T-Mobile Arena | plaza video board,T-Mobile Arena,MESH,1,1,0,20
+TI | dark enamel band behind channel letters,Treasure Island,MESH,1,0,1,6
+TI | diagonal wing name,Treasure Island,FONT,1,1,0,0
+TI | west wing name,Treasure Island,FONT,1,1,0,0
+Treasure Island frontage | road marquee,Treasure Island,MESH,1,0,1,5
+Trump International | parapet name,Trump International,FONT,1,1,0,0
+Trump International | parapet name.001,Trump International,FONT,1,1,0,0
+V13 Sphere | bridge entry | SPHERE,Sphere,FONT,1,1,0,0
+V13 Venetian | resort bridge entry | THE VENETIAN,The Venetian,FONT,1,1,0,0
+V13 bridge | Expo | THE VENETIAN EXPO,Venetian Expo,FONT,1,1,0,0
+V13 bridge | Forum | CAESARS FORUM,Caesars Forum,FONT,1,1,0,0
+V13 | C O N R A D crown,Resorts World,FONT,1,0,0,0
+V13 | East blade monogram,Resorts World,FONT,1,0,0,0
+V13 | Fashion Show entrance letters,Fashion Show,FONT,1,1,0,0
+V13 | Hilton crown,Resorts World,FONT,1,0,0,0
+V13 | Resorts World crown,Resorts World,FONT,1,0,0,0
+V13 | Resorts World shopping entrance,Resorts World,FONT,1,0,0,0
+Vanderpump P06 | east H O T E L,The Vanderpump Hotel,FONT,1,1,0,0
+Vanderpump P06 | east THE,The Vanderpump Hotel,FONT,1,1,0,0
+Vanderpump P06 | east VANDERPUMP,The Vanderpump Hotel,FONT,1,1,0,0
+Vanderpump P06 | east crowned shield and V,The Vanderpump Hotel,MESH,1,1,0,840
+Vanderpump P06 | south ribbon title,The Vanderpump Hotel,FONT,1,1,0,0
+Vanderpump P06 | south roof screen,The Vanderpump Hotel,MESH,1,1,0,6
+Vanderpump P06 | west crowned shield and V,The Vanderpump Hotel,MESH,1,1,0,840
+Vanderpump P06 | west roof screen,The Vanderpump Hotel,MESH,1,1,0,6
+Vanderpump | restaurant fascia,The Vanderpump Hotel,FONT,1,1,0,0
+Vanderpump | roof lounge display fascia,The Vanderpump Hotel,MESH,1,1,0,40
+Vanderpump | rooftop fascia,The Vanderpump Hotel,FONT,1,1,0,0
+Vanderpump | street gable H O T E L,The Vanderpump Hotel,FONT,1,1,0,0
+Vanderpump | street gable T H E,The Vanderpump Hotel,FONT,1,1,0,0
+Vanderpump | street gable VANDERPUMP,The Vanderpump Hotel,FONT,1,1,0,0
+Vdara | northern crown lettering,Vdara,FONT,1,1,0,0
+Venetian west | canal crown lettering,The Venetian,MESH,1,1,0,1922
+Venetian west | pylon inscription 1,The Venetian,MESH,1,1,0,191
+Venetian west | pylon inscription 2,The Venetian,MESH,1,1,0,308
+Venetian west | pylon inscription 3,The Venetian,MESH,1,1,0,256
+Venetian west | pylon inscription 4,The Venetian,MESH,1,1,0,308
+Venetian west | pylon inscription 5,The Venetian,MESH,1,1,0,204
+Venetian west | pylon inscription 6,The Venetian,MESH,1,1,0,152
+Venetian west | pylon inscription 7,The Venetian,MESH,1,1,0,247
+Venetian west | pylon inscription 8,The Venetian,MESH,1,1,0,256
+W Las Vegas V08 | W crown mark,W Las Vegas,FONT,1,0,1,0
+W Las Vegas V08 | W crown mark.001,W Las Vegas,FONT,1,0,1,0
